@@ -37,4 +37,7 @@ time.sleep(5)
 
 driver.find_element(By.ID, "add-to-cart-sauce-labs-backpack").click()
 driver.find_element(By.CSS_SELECTOR, ".shopping_cart_link").click()
-print("STEP 6: Script completed")
+
+driver.find_element(By.XPATH, "//button[@id='remove-sauce-labs-backpack']").click()
+
+print("STEP 6: Script completeed")
